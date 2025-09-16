@@ -1,0 +1,8 @@
+name = "aave-health-factor-trap"
+version = "0.1.0"
+description = "Detects when Aave user's health factor drops below threshold"
+
+[trap]
+address = "0x257bF9aD961bb9e93d0Aa464CEf802738E21B3ad"
+function = "shouldRespond"
+network = "hoodi"
